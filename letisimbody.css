@@ -1,0 +1,105 @@
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f1f3f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #243447;
+            color: white;
+            padding: 25px;
+        }
+
+        header h1 {
+            display: inline-block;
+            margin: 0;
+        }
+
+        nav {
+            float: right;
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #80cbc4;
+        }
+
+        main {
+            width: 60%;
+            margin: 40px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #243447;
+            border-bottom: 2px solid #80cbc4;
+            padding-bottom: 10px;
+        }
+
+        label {
+            display: block;
+            margin-top: 18px;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        .izin {
+            margin-top: 20px;
+        }
+
+        .izin label {
+            display: inline;
+            font-weight: normal;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #243447;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #80cbc4;
+            color: #243447;
+        }
+
+        footer {
+            background-color: #243447;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
